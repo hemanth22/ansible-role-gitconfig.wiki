@@ -2,7 +2,7 @@ Welcome to the ansible-role-gitconfig wiki!
 
 How to execute gitconfig command.
 
-```ansible
+```python
 ---
 - hosts: localhost
   remote_user: root
